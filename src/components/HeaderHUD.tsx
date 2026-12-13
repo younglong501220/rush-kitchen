@@ -43,7 +43,7 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
 }) => {
   return (
     <div className="w-full max-w-5xl mx-auto flex flex-col bg-slate-900 border-b border-slate-800 text-slate-100 select-none">
-      <header className="flex items-center justify-between px-4 py-2.5">
+      <header className="flex items-center justify-between px-4 py-2.5 flex-wrap gap-y-2">
         {/* Zone 1: Wordmark */}
         <div className="flex items-center gap-3">
           <span className="text-xl font-extrabold tracking-tight text-amber-400 font-['Fredoka',sans-serif]">

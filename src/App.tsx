@@ -1418,7 +1418,7 @@ export default function App() {
 
       {/* Footer Info with Hall of Fame */}
       <footer className="w-full max-w-5xl py-2.5 px-4 border-t border-slate-900 text-xs text-slate-400 flex flex-wrap items-center justify-between gap-2.5">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 flex-wrap">
           <span>上菜啦廚房 廚房流水線經營模擬</span>
         </div>
 
