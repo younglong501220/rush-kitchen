@@ -47,7 +47,7 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
         {/* Zone 1: Wordmark */}
         <div className="flex items-center gap-3">
           <span className="text-xl font-extrabold tracking-tight text-amber-400 font-['Fredoka',sans-serif]">
-            PlateUp! 速速上菜
+            上菜啦廚房 Rush Kitchen
           </span>
           <span className="hidden sm:inline-block text-[11px] text-slate-400 font-medium tracking-wide">
             WEB EDITION

@@ -1,4 +1,4 @@
-// Synthesized Web Audio API sound effects engine for PlateUp! Web
+// Synthesized Web Audio API sound effects engine for Rush Kitchen
 // Zero external network dependencies, instant zero-latency feedback
 
 class SoundEngine {

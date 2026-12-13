@@ -57,7 +57,7 @@ export default function App() {
 
   // Statistics
   const [stats, setStats] = useState<KitchenStats>(() => {
-    const savedBest = parseInt(localStorage.getItem('plateup_best_day') || '1', 10);
+    const savedBest = parseInt((localStorage.getItem('rushkitchen_best_day') ?? localStorage.getItem('plateup_best_day')) || '1', 10);
     return {
       dishesServedTotal: 0,
       dishesServedToday: 0,
@@ -1419,7 +1419,7 @@ export default function App() {
       {/* Footer Info with Hall of Fame */}
       <footer className="w-full max-w-5xl py-2.5 px-4 border-t border-slate-900 text-xs text-slate-400 flex flex-wrap items-center justify-between gap-2.5">
         <div className="flex items-center gap-2">
-          <span>PlateUp! Web 廚房流水線經營模擬</span>
+          <span>上菜啦廚房 廚房流水線經營模擬</span>
         </div>
 
         {/* Hall of Fame badge trigger */}

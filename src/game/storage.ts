@@ -19,7 +19,7 @@ export function loadHallOfFame(): HallOfFameData {
   }
 
   // Backwards compatibility with previous single key
-  const legacyBestDay = parseInt(localStorage.getItem('plateup_best_day') || '1', 10);
+  const legacyBestDay = parseInt((localStorage.getItem('rushkitchen_best_day') ?? localStorage.getItem('plateup_best_day')) || '1', 10);
 
   return {
     bestDay: legacyBestDay || 1,
@@ -67,7 +67,7 @@ export function updateHallOfFame(
 
   try {
     localStorage.setItem(HOF_STORAGE_KEY, JSON.stringify(nextData));
-    localStorage.setItem('plateup_best_day', nextData.bestDay.toString());
+    localStorage.setItem('rushkitchen_best_day', nextData.bestDay.toString());
   } catch {
     // storage safe fail
   }
